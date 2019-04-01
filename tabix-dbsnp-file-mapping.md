@@ -45,6 +45,7 @@
 	f = open(f_dir,'r')
 	for f_line in f.xreadlines():
 	f_sp = f_line.strip().split('\t')
+	
 	if f_sp[0] == 'CHR':
 		re.write('\t'.join(f_sp) + '\n')
 	else:
