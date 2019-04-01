@@ -32,7 +32,6 @@
 	tabix -C -s 1 -b 2 -e 2 2_sort_dbsnp.txt.gz 
 
 ####python code searching
-	#dbsnp mapping
 	import os
 	import sys
 	import itertools
@@ -43,6 +42,7 @@
 	f_dir = '/home/starjjbang/Storage/part1/SAAVpedia/test_result/20190312_SNV_val/2_SAAV_pos.txt'
 	re_dir = /home/starjjbang/Storage/part1/SAAVpedia/test_result/20190329_variant_mapping_result/tmp/'
 	re = open(re_dir + '3_20190321_genome_SAAV_pos.txt','w')
+	
 	f = open(f_dir,'r')
 	for f_line in f.xreadlines():
 	f_sp = f_line.strip().split('\t')
